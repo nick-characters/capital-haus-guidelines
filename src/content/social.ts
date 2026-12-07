@@ -23,14 +23,18 @@ export const profile = {
   ],
 };
 
-export const types: Record<PostType, { name: string; purpose: string; topics: string[]; anatomy: string[] }> = {
+/** An anatomy line can link to the section that holds the full rule. */
+export type Line = string | { text: string; link: { label: string; to: string } };
+const FINGERPRINT: Line = { text: 'Apply the fingerprint as described in the', link: { label: 'Graphics section', to: 'fp-composition' } };
+
+export const types: Record<PostType, { name: string; purpose: string; topics: string[]; anatomy: Line[] }> = {
   carousel: {
     name: 'Carousels',
     purpose: 'Multi-slide posts that give the audience something useful. The cover makes one clear claim; the slides that follow back it up.',
     topics: ['Market insights', 'Lessons learned', 'Founder spotlights'],
     anatomy: [
       'Cover headline in Maison Neue Bold, sentence case, four lines at most',
-      'One fingerprint bleeding off a corner, never behind the words',
+      FINGERPRINT,
       'An accent arrow, bottom right, to signal there is more to swipe',
       'Neutral 0.5 or Neutral 5 ground, alternating across the grid',
     ],
@@ -42,7 +46,7 @@ export const types: Record<PostType, { name: string; purpose: string; topics: st
     anatomy: [
       'The line in Architekt, uppercase, set as a callout',
       'An open quote mark, top left, in a muted neutral',
-      'One fingerprint rising from the bottom edge',
+      FINGERPRINT,
       'No arrow: a quote is a single post',
     ],
   },

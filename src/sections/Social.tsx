@@ -67,11 +67,17 @@ export function SocialSection() {
                 ))}
               </Cluster>
               <ul className="x-checks">
-                {t.anatomy.map((a) => (
-                  <li key={a} className="t-body-sm">
-                    {a}
-                  </li>
-                ))}
+                {t.anatomy.map((a) =>
+                  typeof a === 'string' ? (
+                    <li key={a} className="t-body-sm">
+                      {a}
+                    </li>
+                  ) : (
+                    <li key={a.text} className="t-body-sm">
+                      {a.text} <a href={`#${a.link.to}`}>{a.link.label}</a>.
+                    </li>
+                  ),
+                )}
               </ul>
             </Stack>
             <div className="x-approach__imgs x-social__posts">
