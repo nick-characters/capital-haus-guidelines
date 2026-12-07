@@ -1,0 +1,16 @@
+/* Brand fonts. Each weight is its own family so browsers never synthesise bold. */
+@font-face {
+  font-family: 'CH Maison Bold';
+  src: url('../assets/fonts/MaisonNeue-Bold.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'CH Maison Book';
+  src: url('../assets/fonts/MaisonNeue-Book.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'CH Architekt';
+  src: url('../assets/fonts/NBArchitektPro-Regular.woff2') format('woff2');
+  font-display: swap;
+}

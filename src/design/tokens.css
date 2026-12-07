@@ -1,0 +1,112 @@
+/* GENERATED from tokens.json by scripts/gen-tokens.ts. Do not edit by hand.
+   Breakpoints (for reference; media queries can't read variables): sm 600px, md 900px, lg 1200px */
+:root {
+/* Colour */
+  --c-n-05: #F5F2E9;
+  --c-n-1: #E2DED5;
+  --c-n-15: #C7C2B8;
+  --c-n-2: #A39E94;
+  --c-n-3: #7A766E;
+  --c-n-4: #4F4B46;
+  --c-n-5: #292725;
+  --c-red: #FE281F;
+  --c-orange: #FF6900;
+  --c-gold: #F9BC29;
+  --c-blue: #3B83EF;
+  --logo-dark: #101010;
+  --logo-light: #EFEFEF;
+
+  /* Type */
+  --font-title: 'CH Maison Bold', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'CH Maison Book', 'Helvetica Neue', Arial, sans-serif;
+  --font-label: 'CH Architekt', 'Helvetica Neue', Arial, sans-serif;
+  --fs-display: clamp(48px, calc(48px + 3.7037 * (100vw - 360px) / 100), 88px);
+  --lh-display: 1;
+  --ff-display: var(--font-title);
+  --fs-title: clamp(36px, calc(36px + 1.8519 * (100vw - 360px) / 100), 56px);
+  --lh-title: 1;
+  --ff-title: var(--font-title);
+  --fs-heading: clamp(28px, calc(28px + 1.1111 * (100vw - 360px) / 100), 40px);
+  --lh-heading: 1;
+  --ff-heading: var(--font-title);
+  --fs-subheading: clamp(20px, calc(20px + 0.3704 * (100vw - 360px) / 100), 24px);
+  --lh-subheading: 1;
+  --ff-subheading: var(--font-title);
+  --fs-callout: clamp(24px, calc(24px + 1.4815 * (100vw - 360px) / 100), 40px);
+  --lh-callout: 1;
+  --ff-callout: var(--font-label);
+  --fs-strong: clamp(18px, calc(18px + 0.1852 * (100vw - 360px) / 100), 20px);
+  --lh-strong: 1.5;
+  --ff-strong: var(--font-title);
+  --fs-body: 16px;
+  --lh-body: 1.5;
+  --ff-body: var(--font-body);
+  --fs-body-sm: 14px;
+  --lh-body-sm: 1.5;
+  --ff-body-sm: var(--font-body);
+  --fs-label: 12px;
+  --lh-label: 1.2;
+  --ff-label: var(--font-label);
+  --fs-fine: 10px;
+  --lh-fine: 1.5;
+  --ff-fine: var(--font-body);
+  --lh-tight: 1;
+  --lh-body: 1.5;
+  --lh-label: 1.2;
+  --tracking-label: 0.04em;
+  --tracking-title: -0.01em;
+
+  /* Space */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* Size */
+  --size-touch: 44px;
+  --size-control: 44px;
+  --size-control-sm: 32px;
+  --size-icon: 20px;
+  --size-icon-sm: 16px;
+  --size-border: 1px;
+  --size-rule: 4px;
+  --size-sidebar: 264px;
+  --size-content-max: 1280px;
+  --size-measure: 680px;
+  --size-swatch: 160px;
+
+  /* Layout */
+  --columns: 12;
+  --page-margin: clamp(16px, 4vw, 64px);
+  --gutter: clamp(16px, 2vw, 32px);
+  --section-pad: clamp(64px, 8vw, 128px);
+
+  /* Radius */
+  --r-none: 0px;
+  --r-sm: 0px;
+  --r-md: 0px;
+  --r-lg: 0px;
+  --r-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 300ms;
+  --dur-slow: 600ms;
+  --dur-drift: 16000ms;
+
+  /* Layers */
+  --z-base: 1;
+  --z-sticky: 10;
+  --z-overlay: 100;
+  --z-toast: 200;
+
+  /* Fingerprint */
+  --fp-opacity: 0.4;
+}

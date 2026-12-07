@@ -1,0 +1,19 @@
+.c-logo { display: block; width: 100%; height: auto; }
+
+.c-fp {
+  position: absolute;
+  aspect-ratio: 1;
+  pointer-events: none;
+  border-radius: 50%;
+}
+.c-fp.is-drift { animation: fp-drift var(--dur-drift) var(--ease) infinite alternate; will-change: transform; }
+.c-fp.is-drift.is-paused,
+.c-fp.is-drift.is-offscreen { animation-play-state: paused; }
+@keyframes fp-drift {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(6%, -4%) scale(1.06); }
+  100% { transform: translate(-5%, 3%) scale(0.97); }
+}
+
+.c-media { display: block; width: 100%; height: auto; background: var(--surface); border-radius: var(--r-sm); }
+
