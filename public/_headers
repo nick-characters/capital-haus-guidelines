@@ -1,0 +1,14 @@
+# Security headers for Cloudflare Pages (applied to every path).
+# The content security policy allows only this site's own files. Exceptions, and why:
+#   style-src-attr 'unsafe-inline'  React sets sizes and colours through style attributes
+#   img-src guidelines.capital.haus the signature preview loads its images from the full address (works on pages.dev too)
+#   img-src data: blob:             the favicon is embedded; PNG exports are drawn from a blob
+#   font-src data:                  the web fonts are embedded in the stylesheet
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' https://guidelines.capital.haus data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
