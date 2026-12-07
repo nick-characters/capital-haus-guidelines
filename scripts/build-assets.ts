@@ -7,13 +7,14 @@ import { fileURLToPath } from 'node:url';
 import tokens from '../src/design/tokens.json' with { type: 'json' };
 import { CANONICAL, svg as fpSvg, fileName as fpName, type Background } from '../src/design/fingerprint.ts';
 import { images } from '../src/content/imagery.ts';
+import { posts, profile } from '../src/content/social.ts';
 import { applications } from '../src/content/applications.ts';
 import { variants } from '../src/content/logo.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...p: string[]) => join(root, ...p);
 const pub = (...p: string[]) => P('public', ...p);
-const dirs = ['email', 'dl/logos', 'dl/fonts', 'dl/fingerprints', 'dl/colour', 'dl/mockups', 'img/imagery', 'img/mockups'];
+const dirs = ['email', 'img/social', 'dl/logos', 'dl/fonts', 'dl/fingerprints', 'dl/colour', 'dl/mockups', 'img/imagery', 'img/mockups'];
 rmSync(pub('dl'), { recursive: true, force: true });
 rmSync(pub('img'), { recursive: true, force: true });
 for (const d of dirs) mkdirSync(pub(d), { recursive: true });
@@ -89,6 +90,9 @@ for (const a of applications) {
   raster.push({ kind: 'webp', src: P('raw/mockups', `${a.file}.png`), out: pub('img/mockups', `${a.file}.webp`), max: 1600, q: 82 });
   raster.push({ kind: 'jpg', src: P('raw/mockups', `${a.file}.png`), out: pub('dl/mockups', `capital-haus-${a.file}.jpg`), max: 2400, q: 88 });
 }
+// Social: the profile mockup keeps its transparent background; posts are shown at up to 2x their display size
+raster.push({ kind: 'webp', src: P('raw/social', `${profile.file}.webp`), out: pub('img/social', `${profile.file}.webp`), max: 1600, q: 86 });
+for (const p of posts) raster.push({ kind: 'webp', src: P('raw/social', `${p.file}.png`), out: pub('img/social', `${p.file}.webp`), max: 1440, q: 90 });
 execFileSync('python3', ['-I', P('scripts/raster.py')], { input: JSON.stringify(raster), stdio: ['pipe', 'inherit', 'inherit'] });
 
 // Zips are built in the browser (src/lib/packs.ts): the host can't serve .zip files.

@@ -78,6 +78,17 @@ const ordered: Omit<SectionDef, 'num'>[] = [
     ],
   },
   {
+    id: 'social',
+    title: 'Social',
+    question: 'How should Capital Haus show up on Instagram?',
+    who: 'Social and content teams, agencies',
+    blocks: [
+      { id: 'social-profile', title: 'Profile', intro: 'How the account is set up, and how the grid is laid out.', keywords: 'instagram profile bio handle grid avatar' },
+      { id: 'social-posts', title: 'Two post types', intro: 'Carousels inform; quotes correct a misconception. Choose by what the post needs to do.', keywords: 'carousel quote post template insight founder spotlight' },
+      { id: 'social-tone', title: 'Quote tone', intro: 'Quotes carry the most voice in the fewest words, so they get their own test.', keywords: 'tone voice quote misconception honest motivating' },
+    ],
+  },
+  {
     id: 'brand',
     title: 'Brand',
     question: 'What is Capital Haus, and what should every piece of work be measured against?',

@@ -9,6 +9,7 @@ import { TypeSection } from './sections/Type';
 import { FingerprintSection } from './sections/Fingerprints';
 import { ImagerySection } from './sections/Imagery';
 import { VoiceSection } from './sections/Voice';
+import { SocialSection } from './sections/Social';
 import { ApplicationsSection } from './sections/Applications';
 import { SignatureSection } from './sections/Signature';
 import { ResourcesSection } from './sections/Resources';
@@ -44,6 +45,7 @@ export default function App() {
         <TypeSection />
         <FingerprintSection />
         <ImagerySection />
+        <SocialSection />
         <Brand />
         <VoiceSection />
         <ApplicationsSection />

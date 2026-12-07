@@ -379,3 +379,17 @@
   .x-table--dl tr { gap: var(--s-3); }
 }
 .x-tester .x-tester__out:focus, .x-tester .x-tester__out:focus-visible { outline: none; }
+
+/* Social */
+.x-social { align-items: center; }
+.x-social__phone { display: grid; place-items: center; }
+.x-social__phone .c-media { width: min(100%, calc(var(--size-swatch) * 2.4)); height: auto; }
+.x-social__posts .c-media { aspect-ratio: auto; height: auto; }
+.x-tone th { width: 30%; }
+@media (max-width: 600px) {
+  .x-tone tr { display: grid; gap: var(--s-1); padding: var(--s-3) 0; border-bottom: var(--size-border) solid var(--line); }
+  .x-tone th, .x-tone td { width: auto; border: 0; padding: 0; }
+}
+.x-social__posts .c-media { outline: var(--size-border) solid var(--line); outline-offset: calc(var(--size-border) * -1); }
+.x-tone .t-callout { font-size: var(--fs-subheading); line-height: var(--lh-subheading); }
+.x-social__phone .c-media { background: none; }
